@@ -1,0 +1,10 @@
+torch>=2.0.0
+torchaudio>=2.0.0
+transformers>=4.45.0,<4.52.0
+accelerate>=0.20.0
+safetensors>=0.4.0
+Pillow>=9.0.0
+soundfile>=0.12.0
+librosa>=0.10.0
+vocos
+vector-quantize-pytorch
